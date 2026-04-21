@@ -1,0 +1,43 @@
+<h1>Thêm mới sản phẩm</h1>
+
+<form nz-form [formGroup]="productform" (ngSubmit)="onSubmit()">
+
+    <!-- Name -->
+    <nz-form-item>
+        <nz-form-control nzErrorTip="Tên không được để trống">
+            <input nz-input formControlName="name" placeholder="Tên sản phẩm" />
+        </nz-form-control>
+    </nz-form-item>
+
+    <!-- Category -->
+    <nz-form-item>
+        <nz-form-label nzRequired>Loại</nz-form-label>
+        <nz-form-control nzErrorTip="Vui lòng chọn loại">
+            <nz-select formControlName="category" nzPlaceHolder="Chọn loại">
+                <nz-option nzValue="Laptop" nzLabel="Laptop"></nz-option>
+                <nz-option nzValue="Phone" nzLabel="Điện thoại"></nz-option>
+                <nz-option nzValue="Accessory" nzLabel="Phụ kiện"></nz-option>
+            </nz-select>
+        </nz-form-control>
+    </nz-form-item>
+
+    <!-- Price -->
+    <nz-form-item>
+        <nz-form-control nzErrorTip="Giá phải >= 0">
+            <input nz-input type="number" formControlName="price" placeholder="Giá sản phẩm" />
+        </nz-form-control>
+    </nz-form-item>
+
+    <!-- Image -->
+    <nz-form-item>
+        <nz-form-control nzErrorTip="Ảnh không được để trống">
+            <input nz-input formControlName="image" placeholder="Link hình ảnh" />
+        </nz-form-control>
+    </nz-form-item>
+
+    <!-- Submit -->
+    <button [disabled]="!productform.valid" nz-button nzType="primary">
+        Thêm mới
+    </button>
+
+</form>

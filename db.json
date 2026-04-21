@@ -1,0 +1,45 @@
+{
+  "products": [
+    {
+      "name": "Snar phẩm 3",
+      "category": "Accessory",
+      "price": 1000,
+      "image": "https://img.muji.net/img/item/4550344275726_1260.jpg",
+      "id": 3
+    },
+    {
+      "name": "Sản phẩm 5",
+      "image": "https://img.muji.net/img/item/4550344275726_1260.jpg",
+      "category": "2",
+      "price": 200000,
+      "id": 5
+    },
+    {
+      "name": "cong",
+      "category": "Phone",
+      "price": 12,
+      "image": "https://img.muji.net/img/item/4550344275726_1260.jpg",
+      "id": 6
+    }
+  ],
+  "users": [
+    {
+      "email": "angocit@gmaik.com",
+      "password": "$2a$10$4elam8hUOq4ZjmLHZuhPCOTgktrWAiaQGn3zGQsEzuCt24sKHKQai",
+      "name": "Ngọc",
+      "id": 1
+    },
+    {
+      "email": "angocig2@gmail.com",
+      "password": "$2a$10$yPBLwK92MxXsa7sBCBpvreyelTO020Vv/pcYHA82cLxee5Vf/cWaq",
+      "name": "Ngoc2",
+      "id": 2
+    },
+    {
+      "email": "ngocnv34@fe.edu.vn",
+      "password": "$2a$10$fNImcMeOAK29wfDgHAEKIeLK7L6Rd6zuuiVef4Yx8ZoVYaWKzNmBK",
+      "name": "Ngoc 3",
+      "id": 3
+    }
+  ]
+}
